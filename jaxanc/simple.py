@@ -9,12 +9,15 @@ def main():
     while True:
         now = datetime.now()
         current_time = now.strftime("%H:%M:%S")
-        LCD1602.write(0, 0, '   :+)')
+        LCD1602.write(0, 0, 'Greetings!')
         LCD1602.write(1, 1, current_time)
-def destroy ():
+
+
+def destroy():
     LCD1602.clear()
+
 if __name__ == "__main__":
     try:
-            main()
-    except KeybordInterrupt:
-            destroy()
+        main()
+    except KeyboardInterrupt:
+        destroy()
